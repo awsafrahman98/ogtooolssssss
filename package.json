@@ -1,0 +1,17 @@
+{
+  "name": "discord-giveaway-bot",
+  "version": "1.0.0",
+  "description": "Simple Discord giveaway bot (single-file)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Azwaf",
+  "dependencies": {
+    "discord.js": "^14.15.0",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
